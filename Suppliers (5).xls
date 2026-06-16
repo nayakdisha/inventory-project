@@ -1,0 +1,111 @@
+<table class="w-full text-left border-collapse" id="supplierTable">
+                <thead class="bg-slate-50 border-b border-slate-200">
+                    <tr>
+                        <th class="p-4 text-xs uppercase font-bold text-slate-500">Name</th>
+                        <th class="p-4 text-xs uppercase font-bold text-slate-500">Mobile</th>
+                        <th class="p-4 text-xs uppercase font-bold text-slate-500 text-center">Status</th>
+                        <th class="p-4 text-xs uppercase font-bold text-slate-500 text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="supplierTableBody" class="divide-y divide-slate-100"><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(1)">Nexus Digitals</td>
+                <td class="p-4 text-slate-600">9222233333</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(2)">Disha</td>
+                <td class="p-4 text-slate-600">9510709839</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(3)">Alpha Traders</td>
+                <td class="p-4 text-slate-600">9898989898</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(4)">Matrix Technologies</td>
+                <td class="p-4 text-slate-600">9111122222</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(5)">Radhe Enterprise</td>
+                <td class="p-4 text-slate-600">9898989898</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(6)">Jay Designs</td>
+                <td class="p-4 text-slate-600">7016847534</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(7)">bomb</td>
+                <td class="p-4 text-slate-600">1234560789</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(8)">sold</td>
+                <td class="p-4 text-slate-600">7948651320</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(9)">het patel sdg</td>
+                <td class="p-4 text-slate-600">7891234560</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(10)">Deval enterprise</td>
+                <td class="p-4 text-slate-600">8866841714</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(11)">Nexo enterprise</td>
+                <td class="p-4 text-slate-600">1234567890</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(12)">prakash </td>
+                <td class="p-4 text-slate-600">1234567890</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(13)">hardik mansa</td>
+                <td class="p-4 text-slate-600">7894561230</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(14)">Mr jayesh </td>
+                <td class="p-4 text-slate-600">1230456789</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(15)">mr jay </td>
+                <td class="p-4 text-slate-600">7894506123</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(16)">Mr Bharat</td>
+                <td class="p-4 text-slate-600">7410258963</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(17)">Mr patel</td>
+                <td class="p-4 text-slate-600">7894560012</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(18)">xyz</td>
+                <td class="p-4 text-slate-600">1234567890</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(19)">Mr Panchal</td>
+                <td class="p-4 text-slate-600">7890456123</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr><tr>
+                <td class="p-4 font-medium text-slate-700 cursor-pointer hover:text-blue-600" onclick="populateForm(20)">MR Nayak</td>
+                <td class="p-4 text-slate-600">7410258963</td>
+                <td class="p-4 text-center"><span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">ACTIVE</span></td>
+                <td class="p-4 text-center">True</td>
+            </tr></tbody>
+            </table>
